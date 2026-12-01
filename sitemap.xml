@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://bordenastudio.com/</loc></url>
-  <url><loc>https://bordenastudio.com/privacidad.html</loc></url>
-  <url><loc>https://bordenastudio.com/franquicias.html</loc></url>
-  <url><loc>https://bordenastudio.com/servicios/unas.html</loc></url>
-  <url><loc>https://bordenastudio.com/servicios/cejas.html</loc></url>
-  <url><loc>https://bordenastudio.com/servicios/faciales.html</loc></url>
-  <url><loc>https://bordenastudio.com/servicios/estetica-corporal.html</loc></url>
-  <url><loc>https://bordenastudio.com/servicios/medicina-estetica.html</loc></url>
+  <url><loc>https://bordenastudio.com/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/beauty-reset.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/privacidad.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/franquicias.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/trabaja-con-nosotros.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/servicios/unas.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/servicios/cejas.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/servicios/faciales.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/servicios/estetica-corporal.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://bordenastudio.com/servicios/medicina-estetica.html</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>
