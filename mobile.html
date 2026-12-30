@@ -708,6 +708,16 @@ fbq('track', 'PageView');
 
 @media (min-width:701px){.testimonios .section-head h2{white-space:nowrap; max-width:none;}}
 @media (max-width:700px){.testimonios .section-head h2{font-size:1.15rem; white-space:nowrap; letter-spacing:0;}}
+  .gift .gift-wrap{display:flex;align-items:center;justify-content:center;gap:56px;flex-wrap:wrap;text-align:left;}
+  .gift .gift-text{flex:1 1 360px;max-width:560px;}
+  .gift .gift-text p{margin-left:0;}
+  .gift-card{flex:0 0 auto;width:360px;max-width:100%;aspect-ratio:1.586;border-radius:22px;padding:26px 28px;background:linear-gradient(135deg,#f7f1e6 0%,#e9dcc3 100%);color:#0A3244;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(-4deg);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;text-align:left;font-family:'Cinzel',serif;}
+  .gift-card:before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(14,76,107,.25);}
+  .gift-card:after{content:"";position:absolute;right:-20px;top:-20px;width:120px;height:120px;border-radius:50%;border:1px solid rgba(14,76,107,.2);}
+  .gift-card .gc-mono{font-size:2.2rem;letter-spacing:.08em;line-height:1;}
+  .gift-card .gc-title{font-size:1.25rem;letter-spacing:.18em;text-transform:uppercase;}
+  .gift-card .gc-sub{font-family:'Roboto',sans-serif;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-top:4px;}
+  @media (max-width:720px){.gift .gift-wrap{gap:36px;text-align:center;}.gift .gift-text p{margin-left:auto;}.gift-card{transform:rotate(-3deg);width:300px;}}
 </style>
 </head>
 <body>
@@ -994,12 +1004,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section class="gift" id="giftcard">
   <div class="container">
+  <div class="gift-wrap">
+   <div class="gift-text">
     <span class="eyebrow">Regalá BS</span>
     <h2>Bordena Studio Gift Card</h2>
     <p>Regalá un momento especial a esa persona que tanto querés.</p>
     <p>En Bordena Studio nos encargamos de brindar una experiencia inolvidable: un regalo distinto y único para quien más querés.</p>
     <p>Contactate con nosotros para solicitar tu gift card.</p>
     <a class="btn" href="https://wa.me/5492213646687?text=Hola!%20Quiero%20solicitar%20una%20Gift%20Card%20de%20Bordena%20Studio." target="_blank" rel="noopener">Solicitar mi Gift Card</a>
+  </div>
+   <div class="gift-card" aria-hidden="true"><div class="gc-mono">BS</div><div><div class="gc-title">Gift Card</div><div class="gc-sub">Bordena Studio · La Plata</div></div></div>
+  </div>
   </div>
 </section>
 
