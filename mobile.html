@@ -725,6 +725,15 @@ fbq('track', 'PageView');
   .mj-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:820px;margin:0 auto 24px;}
   .mj-chip{border:1px solid rgba(14,76,107,.3);border-radius:100px;padding:9px 18px;color:var(--aegean-deep);text-decoration:none;font-size:.92rem;background:#fff;}
   .mj-chip:hover{background:var(--aegean);color:#fff;}
+
+  .objbox{background:var(--white);border:1px solid rgba(14,76,107,0.12);border-radius:14px;padding:20px 22px;margin-bottom:12px;text-align:center}
+  .objbox h4{font-family:'Cinzel',serif;font-weight:600;color:var(--aegean-deep);font-size:1.05rem;margin-bottom:6px}
+  .objbox .objsub{color:rgba(24,43,49,0.68);font-size:0.9rem;margin-bottom:14px}
+  .objchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+  .objchip{border:1px solid rgba(14,76,107,.3);background:#fff;color:var(--aegean-deep);border-radius:100px;padding:8px 15px;font:500 .85rem 'Roboto',sans-serif;cursor:pointer}
+  .objchip.on{background:var(--aegean);color:#fff;border-color:var(--aegean)}
+  .objinfo{margin-top:14px;font-size:.88rem;color:rgba(24,43,49,0.75);line-height:1.55}
+  .objinfo b{color:var(--aegean-deep)}
 </style>
 </head>
 <body>
@@ -1366,98 +1375,99 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="services-panel" data-panel="piel">
         <div class="catalogo">
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <div class="objbox"><h4>¿Qué querés mejorar?</h4><p class="objsub">Elegí tu objetivo y mirá los tratamientos indicados, cada uno con la aparatología que usamos.</p><div class="objchips"><button type="button" class="objchip" data-t="Arrugas y líneas">Arrugas y líneas</button><button type="button" class="objchip" data-t="Manchas">Manchas</button><button type="button" class="objchip" data-t="Calidad de piel">Calidad de piel</button><button type="button" class="objchip" data-t="Cicatrices y lunares">Cicatrices y lunares</button><button type="button" class="objchip" data-t="Flacidez">Flacidez</button></div><div class="objinfo"></div></div>
+        <details class="catalogo-item" data-tags="Arrugas y líneas|Manchas|Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">BB Glow</span></summary>
           <p>Mejora visiblemente la piel con Dermapen: difumina manchas, alisa líneas de expresión e ilumina. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
         
           <a href="/servicios/bb-glow-aparatologia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=679904bc7e1b56ad337329a3" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Flacidez|Arrugas y líneas|Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Dermapen</span></summary>
           <p>Mejora la textura, aporta luminosidad y estimula colágeno. Atenúa manchas, marcas y cicatrices. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
         
           <a href="/servicios/dermapen-aparatologia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=6799048eb4fab1e1999de134" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Manchas|Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Dermaplaning</span></summary>
           <p>Elimina células muertas y vello fino: piel más suave, luminosa y pareja. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
         
           <a href="/servicios/dermaplaning-aparatologia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=679904734a0bce122fc81ca6" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Manchas|Calidad de piel" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Foliculitis</span></summary>
           <p>Limpieza profunda, exfoliación y activos reparadores para granitos, picazón y marcas en piel. Aparatología utilizada: alta frecuencia, mascarillas, punta de diamante y espátula ultrasónica.</p>
         
           <a href="/servicios/limpieza-de-gluteos-foliculitis-manchas-y-acne.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=67990372b4fab1e1999dd67e" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Arrugas y líneas|Manchas|Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Hollywood Peel</span></summary>
           <p>Rejuvenece, ilumina y mejora la textura de la piel desde la primera sesión.</p>
         
           <a href="/servicios/hollywood-peel.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=679903f6b4fab1e1999dda95" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Hidralips</span></summary>
           <p>Hidrata profundamente y realza la forma natural de los labios con Dermapen y ácido hialurónico.</p>
         
           <a href="/servicios/hidralips.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=681616d5140ffaf469485215" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Manchas" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Limpieza de Axilas</span></summary>
           <p>Despigmentación láser para aclarar axilas y otras zonas oscuras del cuerpo.</p>
         
           <a href="/servicios/despigmentacion-de-axilas-gluteos-entrepierna.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=679902d27e1b56ad337317db" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Calidad de piel" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Limpieza de Espalda</span></summary>
           <p>Elimina granitos y marcas, dejando la piel suave y renovada. Aparatología utilizada: alta frecuencia, mascarillas, punta de diamante y espátula ultrasónica.</p>
         
           <a href="/servicios/limpieza-de-espalda-completa.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=679908f54a0bce122fc847ea" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Limpieza Express</span></summary>
           <p>Limpieza facial rápida y efectiva para piel fresca y renovada. Incluye extracciones, espátula ultrasónica, punta de diamante y alta frecuencia.</p>
         
           <a href="/servicios/limpieza-facial-profunda-express-aparatologia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=679907f84a0bce122fc83d63" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Limpieza Facial Profunda</span></summary>
           <p>Renueva la piel y devuelve luminosidad desde la primera sesión. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
         
           <a href="/servicios/limpieza-profunda-premium-aparatologia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=68161d2c140ffaf4694890de" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Flacidez|Arrugas y líneas" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Radiofrecuencia Facial</span></summary>
           <p>Reafirma y rejuvenece la piel del rostro estimulando colágeno y elastina.</p>
         
           <a href="/servicios/radiofrecuencia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=68eaa171b96ee049a32db630" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Arrugas y líneas|Manchas|Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Peeling Químico</span></summary>
           <p>Personalizado según cada piel para mejorar textura, luminosidad y renovación celular. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
         
           <a href="/servicios/peeling-quimico-aparatologia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=6799052f4a0bce122fc823d4" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Arrugas y líneas|Manchas|Calidad de piel" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Yellow Peel</span></summary>
           <p>Nuestro protocolo más elegido para mejorar manchas, luminosidad y textura de la piel. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
         
           <a href="/servicios/yellow-peel.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=6a394bde16510a9160a5b356" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+        <details class="catalogo-item" data-tags="Arrugas y líneas|Cicatrices y lunares" data-href="/servicios/faciales.html#precios">
           <summary><span class="cat-name">Plasma Pen</span></summary>
           <p>Estimula colágeno y elastina para mejorar estrías, arrugas, cicatrices y flacidez.</p>
         
@@ -1468,56 +1478,57 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="services-panel" data-panel="corporal">
         <div class="catalogo">
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <div class="objbox"><h4>¿Qué querés trabajar?</h4><p class="objsub">Elegí tu objetivo y mirá los tratamientos indicados, cada uno con la aparatología que usamos.</p><div class="objchips"><button type="button" class="objchip" data-t="Flacidez">Flacidez</button><button type="button" class="objchip" data-t="Celulitis">Celulitis</button><button type="button" class="objchip" data-t="Grasa localizada">Grasa localizada</button><button type="button" class="objchip" data-t="Tonificación">Tonificación</button><button type="button" class="objchip" data-t="Cicatrices y lunares">Cicatrices y lunares</button></div><div class="objinfo"></div></div>
+        <details class="catalogo-item" data-tags="Celulitis|Grasa localizada" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Cavitación Corporal</span></summary>
           <p>Ultrasonidos para reducir grasa localizada, mejorar textura y atenuar celulitis.</p>
         
           <a href="/servicios/cavitacion.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=68eaa0ec6465cba3462e85e3" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Grasa localizada" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Lipoláser</span></summary>
           <p>Reduce grasa localizada, afina zonas específicas y mejora el contorno corporal.</p>
         
           <a href="/servicios/lipolaser.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=6974f66811029c73d8cb7838" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Flacidez|Arrugas y líneas" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Radiofrecuencia</span></summary>
           <p>Reafirma, tonifica y rejuvenece la piel estimulando colágeno y elastina.</p>
         
           <a href="/servicios/radiofrecuencia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=68eaa171b96ee049a32db630" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Celulitis" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Vacumterapia</span></summary>
           <p>Tonifica, reduce celulitis y define contornos corporales.</p>
         
           <a href="/servicios/vacumterapia.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=68ea95e0b96ee049a32d63d7" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Flacidez|Grasa localizada|Tonificación" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Electrodos</span></summary>
           <p>Electroestimulación para tonificar y reafirmar la musculatura.</p>
         
           <a href="/servicios/electrodos-3-zonas-a-eleccion.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=67f130d5a8d375aa2500186b" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Flacidez|Cicatrices y lunares" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Tratamiento de Estrías con Plasma Pen</span></summary>
           <p>Estimula colágeno y elastina para mejorar la apariencia de las estrías.</p>
         
           <a href="/servicios/dermapen-para-estrias.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=6a062a40622b40a79dcfc6c0" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+        <details class="catalogo-item" data-tags="Flacidez|Celulitis|Grasa localizada|Tonificación" data-href="/servicios/estetica-corporal.html#precios">
           <summary><span class="cat-name">Pase Libre</span></summary>
           <p>Programa intensivo mensual con acceso a tecnología corporal y facial de última generación.</p>
         
           <a href="/servicios/pase-libre-inicial.html" class="btn btn-ghost btn-sm">Info</a>
           <a href="https://www.tuturno.io/bordenastudio?serviceId=698359934effcfa63d70090a" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item" data-href="/servicios/fibroblast-abdomen-10-x-10-cm-pack-de-3-sesiones.html" data-kw="fibroblast abdomen flacidez piel reafirmar sin cirugia medica pack 3 sesiones">
+        <details class="catalogo-item" data-tags="Flacidez" data-href="/servicios/fibroblast-abdomen-10-x-10-cm-pack-de-3-sesiones.html" data-kw="fibroblast abdomen flacidez piel reafirmar sin cirugia medica pack 3 sesiones">
           <summary><span class="cat-name">Fibroblast Abdomen (10 x 10 cm) - Pack de 3 sesiones <span class="chip-top">NUEVO</span></span></summary>
           <p>Reafirma la piel del abdomen, sin cirugía. Lo realiza nuestra médica, con evaluación previa.</p>
         
@@ -2226,6 +2237,37 @@ try {
   ov.addEventListener('click',function(e){if(e.target===ov)closeS();});
   inp.addEventListener('input',function(){render(inp.value);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ov.classList.contains('open'))closeS();});
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('.objbox').forEach(function(box){
+    var panel=box.closest('.services-panel'),items=panel.querySelectorAll('details.catalogo-item[data-tags]'),info=box.querySelector('.objinfo');
+    var dev=/cavitaci|radiofrecuencia|vacumterapia|lipol|electr|dermapen|plasma pen|dermaplaning/i;
+    function apply(t){
+      box.querySelectorAll('.objchip').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-t')===t);});
+      var apar={},devs={},n=0;
+      panel.querySelectorAll('details.catalogo-item').forEach(function(d){
+        var tg=(d.getAttribute('data-tags')||'').split('|');
+        var show=!t||tg.indexOf(t)>-1;
+        d.style.display=show?'':'none';
+        if(show&&t){
+          n++;
+          var p=d.querySelector('p'),m=p&&p.textContent.match(/Aparatolog[ií]a utilizada:\s*([^.]+)\./);
+          if(m)m[1].split(/,\s*|\s+y\s+/).forEach(function(x){x=x.trim();if(x)apar[x]=1;});
+          var nm=d.querySelector('.cat-name');if(nm&&dev.test(nm.textContent))devs[nm.textContent.trim()]=1;
+        }
+      });
+      if(!t){info.innerHTML='Elegí un objetivo y te mostramos los tratamientos para eso, con la aparatología indicada.';return;}
+      var h='<b>'+t+':</b> '+n+' tratamiento'+(n==1?'':'s')+' abajo.';
+      var a=Object.keys(apar),d=Object.keys(devs);
+      if(d.length)h+='<br><b>Aparatología:</b> '+d.join(', ')+'.';
+      if(a.length)h+='<br><b>Aparatología utilizada:</b> '+a.join(', ')+'.';
+      info.innerHTML=h;
+    }
+    box.addEventListener('click',function(e){var b=e.target.closest('.objchip');if(!b)return;var t=b.getAttribute('data-t');apply(b.classList.contains('on')?'':t);});
+    apply('');
+  });
 })();
 </script>
 </body>
