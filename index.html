@@ -762,13 +762,14 @@ fbq('track', 'PageView');
   .gift .gift-wrap{display:flex;align-items:center;justify-content:center;gap:56px;flex-wrap:wrap;text-align:left;}
   .gift .gift-text{flex:1 1 360px;max-width:560px;}
   .gift .gift-text p{margin-left:0;}
+  .gift-photo{flex:0 0 auto;width:300px;max-width:100%;height:auto;border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(3deg);object-fit:cover;}
   .gift-card{flex:0 0 auto;width:360px;max-width:100%;aspect-ratio:1.586;border-radius:22px;padding:26px 28px;background:linear-gradient(135deg,#f7f1e6 0%,#e9dcc3 100%);color:#0A3244;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:rotate(-4deg);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;text-align:left;font-family:'Cinzel',serif;}
   .gift-card:before{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(14,76,107,.25);}
   .gift-card:after{content:"";position:absolute;right:-20px;top:-20px;width:120px;height:120px;border-radius:50%;border:1px solid rgba(14,76,107,.2);}
   .gift-card .gc-mono{font-size:2.2rem;letter-spacing:.08em;line-height:1;}
   .gift-card .gc-title{font-size:1.25rem;letter-spacing:.18em;text-transform:uppercase;}
   .gift-card .gc-sub{font-family:'Roboto',sans-serif;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75;margin-top:4px;}
-  @media (max-width:720px){.gift .gift-wrap{gap:36px;text-align:center;}.gift .gift-text p{margin-left:auto;}.gift-card{transform:rotate(-3deg);width:300px;}}
+  @media (max-width:720px){.gift .gift-wrap{gap:36px;text-align:center;}.gift .gift-text p{margin-left:auto;}.gift-photo{width:260px;}}
   .mejorar{padding:72px 0;text-align:center;background:#fff;}
   .mejorar h2{font-size:clamp(1.6rem,4vw,2.3rem);color:var(--aegean-deep);margin:8px 0 10px;}
   .mejorar p{max-width:560px;margin:0 auto 26px;color:#5b6770;}
@@ -1087,7 +1088,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2>¿Qué te gustaría mejorar?</h2>
     <p>Elegí tu objetivo y mirá los tratamientos que tenemos para lograrlo.</p>
     <div class="mj-chips"><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Flacidez">Flacidez</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Arrugas%20y%20l%C3%ADneas">Arrugas y líneas</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Manchas">Manchas</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Calidad%20de%20piel">Calidad de piel</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Cicatrices%20y%20lunares">Cicatrices y lunares</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Celulitis">Celulitis</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Grasa%20localizada">Grasa localizada</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Tonificaci%C3%B3n">Tonificación</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Capilar">Capilar</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Cejas%20y%20pesta%C3%B1as">Cejas y pestañas</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=U%C3%B1as">Uñas</a><a class="mj-chip" href="/servicios/tratamientos.html?afeccion=Wellness">Wellness</a></div>
-    <a class="btn" href="/servicios/tratamientos.html">Ver todos los tratamientos</a>
+    <a class="btn" href="/servicios/tratamientos.html">Ver todos los tratamientos</a> <a class="btn" href="/servicios/productos.html" style="margin-left:8px">Ver productos Gennuine</a>
   </div>
 </section>
 
@@ -1102,7 +1103,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Contactate con nosotros para solicitar tu gift card.</p>
     <a class="btn" href="https://wa.me/5492213646687?text=Hola!%20Quiero%20solicitar%20una%20Gift%20Card%20de%20Bordena%20Studio." target="_blank" rel="noopener">Solicitar mi Gift Card</a>
   </div>
-   <div class="gift-card" aria-hidden="true"><div class="gc-mono">BS</div><div><div class="gc-title">Gift Card</div><div class="gc-sub">Bordena Studio · La Plata</div></div></div>
+   <img class="gift-photo" src="/img/gift-card.jpg" alt="Gift Card Beauty for you de Bordena Studio" loading="lazy" width="380" height="600">
   </div>
   </div>
 </section>
@@ -1447,187 +1448,255 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="services-panel active" data-panel="unas">
         <div class="catalogo">
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Semipermanente</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Semipermanente</span></summary>
           <p>Esmaltado semipermanente, incluye hasta 2 decoraciones.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67990a417e1b56ad33735e5c" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67990a417e1b56ad33735e5c" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Kapping Gel</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Kapping Gel</span></summary>
           <p>Cobertura en gel sobre la uña natural, incluye hasta 2 decoraciones.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67990ad24a0bce122fc85ae1" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67990ad24a0bce122fc85ae1" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Dipping</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Dipping</span></summary>
           <p>Técnica con polvos acrílicos para mayor resistencia, incluye hasta 2 decoraciones.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67990aa27e1b56ad337362a1" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67990aa27e1b56ad337362a1" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Kapping Acrílico</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Kapping Acrílico</span></summary>
           <p>Cobertura en acrílico sobre la uña natural.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67990b07b4fab1e1999e209c" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67990b07b4fab1e1999e209c" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Kapping Acrílico Extendido</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Kapping Acrílico Extendido</span></summary>
           <p>Extensión en acrílico para largo adicional.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67fd378d795a7b3c33e4ba16" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67fd378d795a7b3c33e4ba16" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Esculpidas</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Esculpidas</span></summary>
           <p>Uñas esculpidas a medida, hasta talle XL.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67acdc08b6d2c98ae634fbed" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67acdc08b6d2c98ae634fbed" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Softgel</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Softgel</span></summary>
           <p>Extensión con tips flexibles y cobertura en gel.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=679923174a0bce122fc95bc7" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679923174a0bce122fc95bc7" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Belleza de Pies</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Belleza de Pies</span></summary>
           <p>Pedicura completa: cutícula, callos y esmaltado a elección.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=67ab57d72f2df4ad335d9681" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6b22df021db18ead215d8fa2" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Retirado</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Retirado</span></summary>
           <p>Retiro de esmaltado semipermanente, gel o acrílico.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=6964f8e63d859aa8d230762e" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6964f8e63d859aa8d230762e" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Nail Art</span></summary>
+        <details class="catalogo-item" data-href="/servicios/unas.html#precios">
+          <summary onclick="window.location.href='/servicios/unas.html#precios';return false;"><span class="cat-name">Nail Art</span></summary>
           <p>Diseños personalizados sobre cualquier técnica.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=679900b47e1b56ad3373007f&amp;serviceId=688bee6d8881718b8e44b6fe" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/unas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=688bee6d8881718b8e44b6fe" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         </div>
       </div>
       <div class="services-panel" data-panel="cejas">
         <div class="catalogo">
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Perfilado de Cejas</span></summary>
+        <details class="catalogo-item" data-href="/servicios/cejas.html#precios">
+          <summary onclick="window.location.href='/servicios/cejas.html#precios';return false;"><span class="cat-name">Perfilado de Cejas</span></summary>
           <p>Define la forma y resalta tu mirada.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=693964451ed146800b2ae652&amp;serviceId=67992ce64a0bce122fc9c25b" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/cejas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67992ce64a0bce122fc9c25b" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Laminado de Cejas</span></summary>
+        <details class="catalogo-item" data-href="/servicios/cejas.html#precios">
+          <summary onclick="window.location.href='/servicios/cejas.html#precios';return false;"><span class="cat-name">Laminado de Cejas</span></summary>
           <p>Moldea, alisa y fija el vello natural.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=693964451ed146800b2ae652&amp;serviceId=67992d15b4fab1e1999f8830" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/cejas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67992d15b4fab1e1999f8830" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Laminado + Perfilado + Tinte</span></summary>
+        <details class="catalogo-item" data-href="/servicios/cejas.html#precios">
+          <summary onclick="window.location.href='/servicios/cejas.html#precios';return false;"><span class="cat-name">Laminado + Perfilado + Tinte</span></summary>
           <p>El combo completo para un resultado prolijo de punta a punta.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=693964451ed146800b2ae652&amp;serviceId=67992d15b4fab1e1999f8830" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/cejas.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67992d15b4fab1e1999f8830" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         </div>
       </div>
       <div class="services-panel" data-panel="piel">
         <div class="catalogo">
-        <details class="catalogo-item">
-          <summary><span class="cat-name">BB Glow</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">BB Glow</span></summary>
           <p>Mejora visiblemente la piel con Dermapen: difumina manchas, alisa líneas de expresión e ilumina. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=679904bc7e1b56ad337329a3" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679904bc7e1b56ad337329a3" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Dermapen</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Dermapen</span></summary>
           <p>Mejora la textura, aporta luminosidad y estimula colágeno. Atenúa manchas, marcas y cicatrices. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=6799048eb4fab1e1999de134" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6799048eb4fab1e1999de134" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Dermaplaning</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Dermaplaning</span></summary>
           <p>Elimina células muertas y vello fino: piel más suave, luminosa y pareja. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=679904734a0bce122fc81ca6" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679904734a0bce122fc81ca6" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Foliculitis</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Foliculitis</span></summary>
           <p>Limpieza profunda, exfoliación y activos reparadores para granitos, picazón y marcas en piel. Aparatología utilizada: alta frecuencia, mascarillas, punta de diamante y espátula ultrasónica.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=67990372b4fab1e1999dd67e" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67990372b4fab1e1999dd67e" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Hollywood Peel</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Hollywood Peel</span></summary>
           <p>Rejuvenece, ilumina y mejora la textura de la piel desde la primera sesión.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=679903f6b4fab1e1999dda95" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679903f6b4fab1e1999dda95" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Hidralips</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Hidralips</span></summary>
           <p>Hidrata profundamente y realza la forma natural de los labios con Dermapen y ácido hialurónico.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=681616d5140ffaf469485215" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=681616d5140ffaf469485215" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Limpieza de Axilas</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Limpieza de Axilas</span></summary>
           <p>Despigmentación láser para aclarar axilas y otras zonas oscuras del cuerpo.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=679902d27e1b56ad337317db" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679902d27e1b56ad337317db" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Limpieza de Espalda</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Limpieza de Espalda</span></summary>
           <p>Elimina granitos y marcas, dejando la piel suave y renovada. Aparatología utilizada: alta frecuencia, mascarillas, punta de diamante y espátula ultrasónica.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=679908f54a0bce122fc847ea" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679908f54a0bce122fc847ea" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Limpieza Express</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Limpieza Express</span></summary>
           <p>Limpieza facial rápida y efectiva para piel fresca y renovada. Incluye extracciones, espátula ultrasónica, punta de diamante y alta frecuencia.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=679907f84a0bce122fc83d63" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=679907f84a0bce122fc83d63" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Limpieza Facial Profunda</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Limpieza Facial Profunda</span></summary>
           <p>Renueva la piel y devuelve luminosidad desde la primera sesión. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=68161d2c140ffaf4694890de" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=68161d2c140ffaf4694890de" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Radiofrecuencia Facial</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Radiofrecuencia Facial</span></summary>
           <p>Reafirma y rejuvenece la piel del rostro estimulando colágeno y elastina.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=68eaa171b96ee049a32db630" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=68eaa171b96ee049a32db630" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Peeling Químico</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Peeling Químico</span></summary>
           <p>Personalizado según cada piel para mejorar textura, luminosidad y renovación celular. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=6799052f4a0bce122fc823d4" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6799052f4a0bce122fc823d4" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Yellow Peel</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Yellow Peel</span></summary>
           <p>Nuestro protocolo más elegido para mejorar manchas, luminosidad y textura de la piel. Aparatología utilizada: alta frecuencia, espátula ultrasónica, láser facial, láser rojo, radiofrecuencia y punta de diamante.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=6a394bde16510a9160a5b356" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6a394bde16510a9160a5b356" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Plasma Pen</span></summary>
+        <details class="catalogo-item" data-href="/servicios/faciales.html#precios">
+          <summary onclick="window.location.href='/servicios/faciales.html#precios';return false;"><span class="cat-name">Plasma Pen</span></summary>
           <p>Estimula colágeno y elastina para mejorar estrías, arrugas, cicatrices y flacidez.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=698a4eb9416adcaf4ac793c5&amp;serviceId=679902694a0bce122fc8094f" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/faciales.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=681623b2140ffaf46948df94" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         </div>
       </div>
       <div class="services-panel" data-panel="corporal">
         <div class="catalogo">
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Cavitación Corporal</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Cavitación Corporal</span></summary>
           <p>Ultrasonidos para reducir grasa localizada, mejorar textura y atenuar celulitis.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=68eaa0ec6465cba3462e85e3" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=68eaa0ec6465cba3462e85e3" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Lipoláser</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Lipoláser</span></summary>
           <p>Reduce grasa localizada, afina zonas específicas y mejora el contorno corporal.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=6974f66811029c73d8cb7838" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6974f66811029c73d8cb7838" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Radiofrecuencia</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Radiofrecuencia</span></summary>
           <p>Reafirma, tonifica y rejuvenece la piel estimulando colágeno y elastina.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=68eaa171b96ee049a32db630" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=68eaa171b96ee049a32db630" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Vacumterapia</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Vacumterapia</span></summary>
           <p>Tonifica, reduce celulitis y define contornos corporales.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=68ea95e0b96ee049a32d63d7" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=68ea95e0b96ee049a32d63d7" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Electrodos</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Electrodos</span></summary>
           <p>Electroestimulación para tonificar y reafirmar la musculatura.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=67f130d5a8d375aa2500186b" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=67f130d5a8d375aa2500186b" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Tratamiento de Estrías con Plasma Pen</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Tratamiento de Estrías con Plasma Pen</span></summary>
           <p>Estimula colágeno y elastina para mejorar la apariencia de las estrías.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=698a4eb9416adcaf4ac793c5&amp;serviceId=679902694a0bce122fc8094f" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6a062a40622b40a79dcfc6c0" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
-        <details class="catalogo-item">
-          <summary><span class="cat-name">Pase Libre</span></summary>
+        <details class="catalogo-item" data-href="/servicios/estetica-corporal.html#precios">
+          <summary onclick="window.location.href='/servicios/estetica-corporal.html#precios';return false;"><span class="cat-name">Pase Libre</span></summary>
           <p>Programa intensivo mensual con acceso a tecnología corporal y facial de última generación.</p>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=6aa34cf16b7b366d71d16484&amp;serviceId=698359934effcfa63d70090a" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/estetica-corporal.html#precios" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=698359934effcfa63d70090a" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         </div>
       </div>
@@ -1637,32 +1706,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <summary onclick="window.location.href='/servicios/sueroterapia.html';return false;"><span class="cat-name">Sueroterapia <span class="chip-top">NUEVO</span></span></summary>
           <p>Cinco sueros pensados para cada objetivo: Beauty, NAD+ Revitalizante, Training Resistance (deportivo), Detox e Inmunológico / Defensas. Elegí tu sesión o armá tu pack.</p>
           <p><strong>$120.000 por sesión. Pack de 4 sesiones con 15% OFF.</strong></p>
-          <a href="/servicios/sueroterapia.html" class="btn btn-primary btn-sm">Ver sueros y paquetes</a>
-          <a href="https://wa.me/5492213646687?text=Hola!%20Quiero%20consultar%20por%20sueroterapia%20en%20Bordena%20Studio." target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar por WhatsApp</a>
+        
+          <a href="/servicios/sueroterapia.html" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6afa1e8e1571da0e68ae2e4d" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         <details class="catalogo-item" data-href="/servicios/mesoterapia.html" data-kw="mesoterapia prp plasma plaquetas facial capilar pack 6 sesiones cuotas">
           <summary onclick="window.location.href='/servicios/mesoterapia.html';return false;"><span class="cat-name">Plasma Rico en Plaquetas (PRP) Facial</span></summary>
           <p>Rejuvenecimiento natural que estimula colágeno, mejora la calidad de la piel y devuelve firmeza.</p>
-          <a href="/servicios/mesoterapia.html" class="btn btn-primary btn-sm">Ver precios y packs</a>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=698a4eb9416adcaf4ac793c5&amp;serviceId=6a1479e62c2eb8ccbb1445d8" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/mesoterapia.html" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6a1479e62c2eb8ccbb1445d8" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         <details class="catalogo-item" data-href="/servicios/mesoterapia.html" data-kw="mesoterapia prp plasma plaquetas facial capilar pack 6 sesiones cuotas">
           <summary onclick="window.location.href='/servicios/mesoterapia.html';return false;"><span class="cat-name">Plasma Rico en Plaquetas (PRP) Capilar</span></summary>
           <p>Estimula el crecimiento y fortalece el cabello desde la raíz.</p>
-          <a href="/servicios/mesoterapia.html" class="btn btn-primary btn-sm">Ver precios y packs</a>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=698a4eb9416adcaf4ac793c5&amp;serviceId=6ada53357d3af1b1e00986f8" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/mesoterapia.html" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6ada53357d3af1b1e00986f8" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         <details class="catalogo-item" data-href="/servicios/mesoterapia.html" data-kw="mesoterapia prp plasma plaquetas facial capilar pack 6 sesiones cuotas">
           <summary onclick="window.location.href='/servicios/mesoterapia.html';return false;"><span class="cat-name">Mesoterapia Facial</span></summary>
           <p>Hidrata profundamente y ayuda a mantener una piel saludable, fresca y revitalizada.</p>
-          <a href="/servicios/mesoterapia.html" class="btn btn-primary btn-sm">Ver precios y packs</a>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=698a4eb9416adcaf4ac793c5&amp;serviceId=6a11b6b0a7300dc1c2aa6fc5" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/mesoterapia.html" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6a11b6b0a7300dc1c2aa6fc5" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         <details class="catalogo-item" data-href="/servicios/mesoterapia.html" data-kw="mesoterapia prp plasma plaquetas facial capilar pack 6 sesiones cuotas">
           <summary onclick="window.location.href='/servicios/mesoterapia.html';return false;"><span class="cat-name">Mesoterapia Capilar</span></summary>
           <p>Fortalece el cabello, estimula el crecimiento y mejora la densidad capilar.</p>
-          <a href="/servicios/mesoterapia.html" class="btn btn-primary btn-sm">Ver precios y packs</a>
-          <a href="https://www.tuturno.io/bordenastudio?professionalId=698a4eb9416adcaf4ac793c5&amp;serviceId=6a11b5ec7b4c37496228569a" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Consultar precio</a>
+        
+          <a href="/servicios/mesoterapia.html" class="btn btn-ghost btn-sm">Info</a>
+          <a href="https://www.tuturno.io/bordenastudio?serviceId=6a11b5ec7b4c37496228569a" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Reservá tu turno</a>
         </details>
         </div>
       </div>
