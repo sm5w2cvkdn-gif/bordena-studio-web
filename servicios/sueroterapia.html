@@ -40,6 +40,9 @@
   .hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin-bottom:18px;color:var(--deep);}
   .hero p{max-width:620px;margin:0 auto 30px;color:var(--gray);font-size:1.08rem;}
   .hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 auto 26px;max-width:640px;}.chips span{border:1px solid rgba(14,76,107,.25);color:var(--aegean);padding:7px 16px;border-radius:100px;font-size:.85rem;background:#fff;}
+  .paso-list{list-style:none;max-width:640px;margin:0 auto;display:grid;gap:12px;text-align:left;}.paso-list li{background:#fff;border:1px solid #e6eaed;border-radius:14px;padding:14px 18px;}.paso-list li::before{content:"✓";color:var(--aegean);font-weight:700;margin-right:10px;}
+  .cuotas{display:block;margin-top:10px;font-size:.9rem;color:var(--deep);font-weight:500;}
   .promo-pill{display:inline-block;margin-bottom:22px;background:var(--aegean);color:#fff;border:1px solid var(--aegean);padding:8px 20px;border-radius:100px;font-size:.85rem;font-weight:600;}
   /* SECTIONS */
   section.block{padding:84px 0;}
@@ -119,11 +122,25 @@
     <span class="promo-pill">15% OFF en el pack de 4 sesiones</span>
     <span class="eyebrow">Sueroterapia en La Plata</span>
     <h1>Sueroterapia a tu medida</h1>
-    <p>Cinco sueros pensados para cada objetivo: rendimiento, juventud, belleza, depuración y control de peso. Elegí tu sesión o armá tu pack y ahorrá.</p>
+    <p>Seis sueros pensados para cada objetivo: rendimiento, juventud, belleza, energía, depuración y control de peso. Elegí tu sesión o armá tu pack y ahorrá.</p>
+    <div class="chips"><span>Cansancio</span><span>Piel apagada</span><span>Rendimiento deportivo</span><span>Control de peso</span></div>
     <div class="ctas">
       <a class="btn btn-primary" href="#paquetes">Ver paquetes</a>
       <a class="btn btn-ghost" href="https://wa.me/5492213646687?text=Hola!%20Quiero%20consultar%20por%20sueroterapia%20en%20Bordena%20Studio." target="_blank" rel="noopener">Consultar por WhatsApp</a>
     </div>
+  </div>
+</section>
+
+<section class="block" id="tepasa">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow">¿Te pasa esto?</span><h2>La sueroterapia puede ayudarte</h2></div>
+    <ul class="paso-list">
+      <li>Te sentís cansada o sin energía durante el día</li>
+      <li>Tu piel se ve apagada o sin luminosidad</li>
+      <li>Entrenás y querés recuperarte mejor</li>
+      <li>Querés un apoyo para tu plan de control de peso</li>
+      <li>Sentís que tu cuerpo necesita un reinicio</li>
+    </ul>
   </div>
 </section>
 
@@ -139,6 +156,7 @@
       <div class="suero"><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/39569474/pexels-photo-39569474.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sueroterapia Antiage en Bordena Studio" style="object-position:center center"></div><h3>Beauty Antiage</h3><span class="alias">Antiage</span><p>Pensado para el cuidado de tu piel y tu bienestar a largo plazo.</p></div>
       <div class="suero"><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/6191530/pexels-photo-6191530.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sueroterapia Belleza en Bordena Studio" style="object-position:center center"></div><h3>Beauty</h3><span class="alias">Belleza</span><p>Un aporte extra para que te veas y te sientas radiante.</p></div>
       <div class="suero"><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/39569474/pexels-photo-39569474.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sueroterapia Depuración en Bordena Studio" style="object-position:left center"></div><h3>Detox</h3><span class="alias">Depuración</span><p>Para darle a tu cuerpo un reinicio y sentirte más liviana.</p></div>
+      <div class="suero"><div class="ph"><img loading="lazy" src="https://images.pexels.com/photos/6191530/pexels-photo-6191530.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Sueroterapia NAD+ Revitalizante en Bordena Studio" style="object-position:left center"></div><h3>NAD+ Revitalizante</h3><span class="alias">Energía y longevidad</span><p>Para recuperar energía y cuidar tu bienestar a largo plazo. Consultá el valor por WhatsApp.</p></div>
       <div class="suero"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=700&q=75" alt="Sueroterapia Quemagrasa en Bordena Studio" style="object-position:right center"></div><h3>Weight Control</h3><span class="alias">Quemagrasa</span><p>Como complemento de tu plan de alimentación y actividad física.</p></div>
     </div>
   </div>
@@ -155,7 +173,8 @@
       <div class="pack">
         <h3>1 sesión</h3>
         <p class="sub">Ideal para probar</p>
-        <div class="price">Desde $100.000<small>por sesión</small></div>
+        <div class="price">Desde $100.000<small>por sesión en efectivo o transferencia</small></div>
+        <span class="cuotas">o 3 cuotas sin interés de $36.667</span>
         <ul>
           <li>Elegís el suero que más te guste</li>
           <li>Asesoramiento previo</li>
@@ -168,7 +187,8 @@
         <h3>Pack de 4 sesiones</h3>
         <p class="sub">Para resultados sostenidos</p>
         <div class="price-old">Desde $400.000</div>
-        <div class="price">Desde $340.000<small>equivale a $85.000 por sesión</small></div>
+        <div class="price">Desde $340.000<small>en efectivo o transferencia · equivale a $85.000 por sesión</small></div>
+        <span class="cuotas">o 3 cuotas sin interés de $124.667</span>
         <ul>
           <li>4 sesiones con el suero que elijas</li>
           <li>15% de descuento sobre el valor individual</li>
@@ -177,7 +197,7 @@
         <a class="btn btn-primary" href="https://wa.me/5492213646687?text=Hola!%20Quiero%20el%20pack%20de%204%20sesiones%20de%20sueroterapia." target="_blank" rel="noopener">Quiero mi pack</a>
       </div>
     </div>
-    <p class="note">El valor final depende del suero elegido. Consultá el precio exacto por WhatsApp.</p>
+    <p class="note">El valor final depende del suero elegido. Las cuotas sin interés tienen un 10% de recargo sobre el precio de efectivo o transferencia. Consultá el precio exacto por WhatsApp.</p>
   </div>
 </section>
 
@@ -201,13 +221,12 @@
     <div class="head">
       <span class="eyebrow">Por qué en Bordena</span>
       <h2>Una experiencia completa</h2>
-      <p>Sumá tu sesión a tu circuito Beauty Reset y resolvé todo en una sola visita.</p>
+      <p>Una sesión pensada para tu bienestar, con atención profesional de principio a fin.</p>
     </div>
     <ul class="ticks">
       <li>Atención profesional y personalizada</li>
       <li>Ambiente cuidado y relajante</li>
       <li>Café con snack de cortesía</li>
-      <li>Combinable con Beauty Reset</li>
       <li>Turnos online las 24 horas</li>
       <li>Lunes a sábados de 10 a 20 hs</li>
     </ul>
@@ -221,7 +240,8 @@
       <details><summary>¿Qué es la sueroterapia?</summary><p>Es un tratamiento en el que se administran, por vía endovenosa, vitaminas, minerales y otros nutrientes seleccionados según tu objetivo. Siempre con atención profesional.</p></details>
       <details><summary>¿Cómo elijo mi suero?</summary><p>Si tenés dudas, escribinos por WhatsApp y te asesoramos según lo que busques: rendimiento, piel, belleza, depuración o control de peso.</p></details>
       <details><summary>¿Cuántas sesiones necesito?</summary><p>Depende de tu objetivo. Por eso ofrecemos el pack de 4 sesiones con descuento, y en tu primera visita te recomendamos cuántas te convienen.</p></details>
-      <details><summary>¿Puedo combinarlo con mis otros servicios?</summary><p>Sí. Podés sumar tu sesión a un circuito Beauty Reset de uñas, cejas y faciales, y resolver todo en el mismo día.</p></details>
+      <details><summary>¿Qué formas de pago tienen?</summary><p>Efectivo o transferencia al precio publicado, o hasta 3 cuotas sin interés con tarjeta (con un 10% sobre el precio de contado).</p></details>
+      <details><summary>¿Qué es el NAD+?</summary><p>Es uno de nuestros sueros, pensado para energía y longevidad. Escribinos por WhatsApp y te contamos si es para vos.</p></details>
       <details><summary>¿Cómo reservo?</summary><p>Online por nuestro sistema de turnos, disponible las 24 horas, o por WhatsApp al 221 364-6687.</p></details>
     </div>
   </div>
@@ -236,7 +256,7 @@
       <a class="btn btn-ghost" href="https://wa.me/5492213646687?text=Hola!%20Quiero%20consultar%20por%20sueroterapia%20en%20Bordena%20Studio." target="_blank" rel="noopener">Consultar por WhatsApp</a>
     </div>
     <div class="more">
-      <a href="/servicios/unas.html">Uñas</a><a href="/servicios/cejas.html">Cejas</a><a href="/servicios/faciales.html">Faciales</a><a href="/servicios/estetica-corporal.html">Estética Corporal</a><a href="/servicios/medicina-estetica.html">Medicina Estética</a><a href="/beauty-reset.html">Beauty Reset</a>
+      <a href="/servicios/unas.html">Uñas</a><a href="/servicios/cejas.html">Cejas</a><a href="/servicios/faciales.html">Faciales</a><a href="/servicios/estetica-corporal.html">Estética Corporal</a><a href="/servicios/medicina-estetica.html">Medicina Estética</a>
     </div>
   </div>
 </section>
